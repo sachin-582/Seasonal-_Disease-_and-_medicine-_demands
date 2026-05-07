@@ -4,14 +4,14 @@ A machine learning-based healthcare system that predicts seasonal diseases and e
 
 # Seasonal Diseases and Medicine Demand Prediction Using Machine Learning
 
-## 📌 Project Overview
+##  Project Overview
 The **Seasonal Diseases and Medicine Demand Prediction Using Machine Learning** project is an intelligent healthcare prediction system designed to analyze seasonal disease patterns and forecast future medicine demand using machine learning algorithms.
 
 The system uses historical healthcare records, environmental conditions, and seasonal trends to predict disease outbreaks and estimate medicine requirements in advance. This helps hospitals, pharmacies, and healthcare organizations improve medicine stock management and healthcare planning.
 
 ---
 
-# 🎯 Objectives
+#  Objectives
 - Predict seasonal disease outbreaks
 - Forecast medicine demand using machine learning
 - Analyze healthcare and weather-related data
@@ -20,7 +20,7 @@ The system uses historical healthcare records, environmental conditions, and sea
 
 ---
 
-# 🚀 Features
+#  Features
 - Disease prediction based on seasonal trends
 - Medicine demand forecasting
 - Data preprocessing and analysis
@@ -31,7 +31,7 @@ The system uses historical healthcare records, environmental conditions, and sea
 
 ---
 
-# 🛠️ Technologies Used
+# Technologies Used
 
 ## Programming Language
 - Python
@@ -51,7 +51,7 @@ The system uses historical healthcare records, environmental conditions, and sea
 
 ---
 
-# 📂 Dataset Information
+#  Dataset Information
 The dataset contains:
 - Seasonal disease records
 - Weather information
@@ -66,10 +66,3 @@ The dataset contains:
 - Jupyter Notebook / VS Code
 - Minimum 4GB RAM
 
----
-
-# 📥 Installation Guide
-
-## Step 1: Clone Repository
-```bash
-git clone https://github.com/your-username/project-name.git
